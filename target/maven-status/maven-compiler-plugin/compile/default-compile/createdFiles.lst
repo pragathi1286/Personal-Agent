@@ -1,0 +1,4 @@
+app\ChatLog.class
+app\Application.class
+app\ChatLogRepository.class
+app\AgentController.class
